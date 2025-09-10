@@ -1,0 +1,39 @@
+{
+  "name": "my-login-manager",
+  "version": "1.0.0",
+  "description": "Simple, universal, god-like powerful authentication manager for JS/TS. Works with fetch, axios, cookies, headers, and auto-refresh.",
+  "main": "simple-login.js",
+  "types": "src/loginManager.d.ts",
+  "keywords": [
+    "auth",
+    "login",
+    "token",
+    "jwt",
+    "refresh-token",
+    "session",
+    "universal-auth",
+    "axios",
+    "fetch",
+    "typescript"
+  ],
+  "author": "Martins Kelvin <martinsifekelvin@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/martino-kevo/my-login-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/martino-kevo/my-login-manager/issues"
+  },
+  "homepage": "https://github.com/martino-kevo/my-login-manager#readme",
+  "files": [
+    "src",
+    "simple-login.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "echo 'Nothing to build yet, JS is ready!'",
+    "prepublishOnly": "npm run build"
+  }
+}
